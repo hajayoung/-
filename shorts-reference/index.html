@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1만 미만 쇼츠 참고서</title>
+<meta name="claude:search" content="구독자 1천~1만 명 미만인 국내외 유튜브 채널에서 크게 터진 쇼츠 292편을 모은 한국어 참고 사이트. 공통점, 유행과 맞닿은 소재, 유행과 상관없는 소재를 나눠 보여주고, 23편은 표지와 자막, 댓글까지 뜯어봤다. 원본 링크와 조회수로 검색, 필터, 정렬, 담기를 할 수 있고 바로 쓰는 대본 틀이 있다. 쇼츠 레퍼런스, 벤치마킹, YouTube Shorts outlier library.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15181e);--ink:light-dark(#14161a,#eceef2);--dim:light-dark(#565c66,#a6adb8);--line:light-dark(#d9dce2,#343a45);--soft:light-dark(#f1f3f6,#1f242d);--hero:light-dark(#0a4dff,#0a3fd0);
+--N:light-dark(#0a5cff,#4d8bff);--F:light-dark(#c98500,#c98500);--T:light-dark(#d9254f,#e0427a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;font-weight:400;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.2vw,52px);line-height:1.12}h2{font-size:clamp(28px,3.6vw,38px);line-height:1.18}
+h3{font-size:19px;line-height:1.35;margin:0}p{margin:0;max-width:66ch}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0 0}section>.w>p:first-of-type{margin-top:12px;color:var(--dim)}
+:focus-visible{outline:3px solid var(--N);outline-offset:2px}
+.hero{background:var(--hero);color:#fff}.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;padding-block:40px;align-items:center}
+.hero p{margin-top:16px;font-size:17px}.hero :focus-visible{outline-color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-weight:700}.key span{display:flex;align-items:center;gap:8px}.key i{width:14px;height:20px;border-radius:3px;background:#fff}.key .T{background:#ffd23e}.key .F{background:#9db8ff}
+.wall{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.wall a{aspect-ratio:9/15;border-radius:7px;background:#fff;color:#0a2c8c;text-decoration:none;padding:7px 6px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;line-height:1.25;overflow:hidden;transition:transform .15s}
+.wall a:hover{transform:translateY(-3px)}.wall b{font-size:15px}.wall span{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.wall .T{background:#ffd23e;color:#4a3300}.wall .F{background:#9db8ff}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:12px 11px;text-decoration:none;font-weight:500;min-height:46px}nav a:hover{color:var(--N)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px;margin-top:28px}
+.bar{display:grid;grid-template-columns:118px minmax(0,1fr) 42px;gap:12px;align-items:center;padding:7px 0}
+.bar .t{display:flex;gap:2px;height:30px}.bar .t i{display:flex;align-items:center;justify-content:center;font:700 13px/1 inherit;font-style:normal;color:#fff;border-radius:4px;min-width:4px}.bar b{text-align:right;white-space:nowrap}.bar .t .F{color:#1b1200}.bar .t .N{color:light-dark(#fff,#0b1020)}.two ul{padding-left:20px;margin:10px 0 0}.card:last-child:nth-child(odd){grid-column:1/-1}
+.N{--c:var(--N)}.F{--c:var(--F)}.T{--c:var(--T)}.bar i{background:var(--c,var(--N))}
+.lg{display:flex;flex-wrap:wrap;gap:4px 18px;margin:6px 0 10px;font-size:14px}.dot::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px}
+.note{font-size:14px;color:var(--dim)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;margin-top:32px}
+.facts strong{display:block;font:400 40px/1 "Black Han Sans",sans-serif;color:var(--N);margin-bottom:10px}.facts p{margin-top:8px}
+.rows{margin-top:28px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:12px 36px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row .big{font:400 26px/1.2 "Black Han Sans",sans-serif;color:var(--c)}.row p+p{margin-top:8px}.row ul{margin:0;padding:0;list-style:none}.row li{padding:5px 0}.row li a{display:inline-block;padding:3px 0}.row li small{color:var(--dim);font-size:14px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+button,select,input{font:inherit;color:inherit}
+.chips button,.btn{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:22px;background:var(--bg);cursor:pointer}
+.chips button:hover,.btn:hover{border-color:var(--ink)}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.card{background:var(--soft);border-radius:14px;padding:20px;display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-content:start}
+.shot{aspect-ratio:9/16;border-radius:10px;background:#101216;color:#fff;padding:12px 8px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;font-size:13px;line-height:1.35;align-self:start}
+.shot b{min-height:1px}.shot b:first-child{color:#ffe14a}.shot em{font-style:normal;color:#c3c9d4}
+.card h3 a{text-decoration-thickness:1px;text-underline-offset:3px}.meta{font-size:14px;color:var(--dim);margin-top:6px}
+.card dl{grid-column:1/-1;margin:0;display:grid;grid-template-columns:76px minmax(0,1fr);gap:9px 12px}.card dt{font-weight:700}.card dd{margin:0}
+.card .use{background:var(--bg);border-radius:10px;padding:14px;margin-top:4px;grid-column:1/-1;display:grid;grid-template-columns:62px minmax(0,1fr);gap:9px 12px}
+.tpl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}.tpl article{border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}.tpl ol{margin:0;padding-left:20px}.tpl li{padding:3px 0}.tpl .btn{margin-top:auto;align-self:start}
+.tool{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}.tool label{font-size:14px;color:var(--dim)}.tool input,.tool select{display:block;width:100%;min-height:46px;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);margin-top:4px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-size:14px;color:var(--dim);font-weight:500;padding:10px 8px;border-bottom:2px solid var(--ink);white-space:nowrap}td{padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}td .dot{white-space:nowrap}td small{display:block;font-size:14px;color:var(--dim)}
+.star{width:44px;height:44px;margin:-10px 0;border:0;background:none;cursor:pointer;font-size:22px;line-height:1;color:var(--dim)}.star[aria-pressed=true]{color:var(--F)}
+.basis{background:var(--soft);margin-top:72px;padding:56px 0 64px}.basis ul{padding-left:20px;margin:12px 0 0}.basis li{padding:4px 0;max-width:66ch}
+@media(max-width:960px){.hero .w{grid-template-columns:minmax(0,1fr);gap:26px;padding-block:30px}.two,.cards{grid-template-columns:minmax(0,1fr)}.facts,.tpl{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}.tool{grid-template-columns:repeat(2,minmax(0,1fr))}.tool label:first-child{grid-column:1/-1}}
+@media(max-width:600px){.w{padding:0 16px}section{padding-top:52px}.wall{grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}.wall a{padding:0;align-items:center;justify-content:center;border-radius:5px}.wall span{display:none}.wall b{font-size:13px;letter-spacing:-.04em}.facts,.tpl{grid-template-columns:minmax(0,1fr)}.card{grid-template-columns:112px minmax(0,1fr);padding:16px;gap:14px}.bar{grid-template-columns:92px minmax(0,1fr) 44px;gap:8px}
+#tb thead{display:none}#tb tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:12px 0;border-bottom:1px solid var(--line)}#tb td{border:0;padding:2px 0}#tb td:nth-child(1){grid-column:1}#tb td:nth-child(2){grid-column:2;grid-row:1;padding-left:10px;font-weight:700}#tb td:nth-child(n+3){grid-column:1/-1;text-align:left;font-size:14px}#tb td:nth-child(3)::before{content:"구독자 "}#tb td:nth-child(4)::before{content:"평소 대비 "}#tb td:nth-child(5)::before{content:"길이 "}#tb td:nth-child(6)::before{content:"참여율 "}#tb td:nth-child(7){grid-column:1}#tb td:nth-child(8){grid-column:2;grid-row:2/6;align-self:end}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wall a{transition:none}}
+</style></head><body>
+<header class="hero"><div class="w"><div>
+<h1>작은 채널이 직접 만들어 터뜨린 쇼츠 31편, 25편은 유행과 상관없었다</h1>
+<p>구독자 1천~1만 명 미만 채널에서 석 달간 가장 많이 본 쇼츠 187편을 골랐습니다. 대부분은 방송을 재편집했거나 출처를 알 수 없는 영상이고, 직접 만든 것으로 보이는 31편만 칸으로 펼쳤습니다.</p>
+<div class="key"><span><i></i>유행 무관 25</span><span><i class="T"></i>유행 소재 5</span><span><i class="F"></i>유명 작품 1</span></div>
+<p class="note" style="color:#dbe5ff;font-size:14px">칸을 누르면 원본 쇼츠로 갑니다. 숫자는 조회수(만 회).</p>
+</div><div class="wall" id="wall"></div></div></header>
+<nav aria-label="목차"><div class="w"><a href="#common">공통점</a><a href="#trend">유행과 맞닿은 것</a><a href="#free">유행과 상관없는 것</a><a href="#cards">뜯어본 23편</a><a href="#talk">심리·대화</a><a href="#tpl">대본 틀</a><a href="#all">전체 292편</a><a href="#basis">기준과 한계</a></div></nav>
+<main>
+<section id="common"><div class="w"><h2>터진 쇼츠의 공통점</h2><p>국내 92편, 해외 95편을 같은 기준으로 세었습니다.</p>
+<div class="two"><div><h3>누가 만들었고 유행에 기댔나</h3><div class="lg"><span class="dot N">유행 무관</span><span class="dot F">유명인·유명 작품</span><span class="dot T">지금 유행</span></div><div id="b1"></div><p class="note">재편집 영상은 유명인과 유행에 기대고, 직접 만든 영상은 그렇지 않습니다.</p></div>
+<div><h3>길이</h3><div class="lg"><span>국내 92편 + 해외 95편</span></div><div id="b2"></div><p class="note">가운데 값은 국내 18.5초, 해외 23초입니다. 1분을 넘긴 건 14편뿐입니다.</p></div></div>
+<div class="facts">
+<div><strong>158 / 174</strong><h3>평소 조회수의 100배를 넘겼다</h3><p>평소 조회수를 알 수 있는 174편 중 158편입니다. 구독자가 봐준 게 아니라 모르는 사람에게 퍼졌다는 뜻입니다. 구독자가 적어도 시작할 수 있습니다.</p></div>
+<div><strong>한 장면</strong><h3>상황 하나, 반전 하나로 끝난다</h3><p>우는 아기에게 다가오는 장난감, 착한 동료를 때릴 수 있냐는 질문. 뜯어본 영상은 대부분 장면을 바꿔도 이야기는 하나였습니다.</p></div>
+<div><strong>말이 없어도</strong><h3>소리를 꺼도, 한국어를 몰라도 안다</h3><p>국내 최상위권인 아기, 벽 챌린지, 우사기 영상은 댓글에 여러 나라 말이 섞여 있습니다. 첫 화면만으로 상황이 이해됩니다.</p></div>
+<div><strong>28편</strong><h3>‘~의 정체’ 제목은 필수가 아니다</h3><p>이유, 정체, 결말, 질문으로 궁금하게 만든 제목은 넓게 잡아도 187편 중 28편입니다. 나머지는 상황을 그대로 적었습니다.</p></div>
+<div><strong>빈칸</strong><h3>댓글은 영상이 남긴 틈에 달린다</h3><p>64일 비행 영상엔 “화장실은?”이, 말버릇 영상엔 “착한 게 왜 잘못이냐”가 달렸습니다. 다 설명하지 않거나 편이 갈리는 지점이 있습니다.</p></div>
+<div><strong>0.6%</strong><h3>조회수가 커도 반응은 적다</h3><p>국내 92편의 참여율 가운데 값입니다. 조회수는 짧은 반복 재생으로도 쌓이니, 참고할 때는 참여율을 같이 보세요.</p></div>
+</div></div></section>
+
+<section id="trend"><div class="w"><h2>요즘 유행과 맞닿은 부분</h2><p>유행 소재는 빨리 오르지만 대부분 남의 얼굴, 음악, 캐릭터에 기댑니다. 소재보다 올리는 시기를 배우는 쪽이 안전합니다.</p><div class="rows" id="tr"></div></div></section>
+
+<section id="free"><div class="w"><h2>유행과 상관없는 부분</h2><p>내년에 올려도 통할 소재입니다. 편수는 국내외 187편 중 유행 무관으로 나눈 91편을 주제별로 센 것입니다.</p><div class="rows" id="fr"></div></div></section>
+
+<section id="cards"><div class="w"><h2>뜯어본 23편</h2><p>직접 따라 만들 수 있는 것 위주로 골라 표지, 자막, 댓글을 읽었습니다. ‘왜 통했나’는 제 해석이고, 각 카드에 무엇을 확인했는지 적었습니다.</p>
+<div class="chips" id="cf"></div><div class="cards" id="cd"></div></div></section>
+
+<section id="talk"><div class="w"><h2>심리·대화 쇼츠는 목록보다 말로 푼 영상에 반응이 붙었다</h2><p>국내 심리·관계 쇼츠 38편(조회수 10만 이상)에서 방송 재편집을 뺀 비교입니다.</p>
+<div class="two"><div><h3>참여율 가운데 값</h3><div id="b3" style="margin-top:10px"></div><p class="note">조회수 가운데 값도 15초 이하 17.7만, 30초 초과 27.7만으로 긴 쪽이 높습니다. 다만 최고 기록인 140만 회는 7초 목록형입니다.</p></div>
+<div><h3>목록이 알려주는 것</h3><ul><li><b>숫자 제목은 흔합니다.</b> 38편 중 12편이 ‘3가지, 10가지’ 형식이라 그것만으로는 구별되지 않습니다.</li><li><b>유행에 기댄 영상은 0편입니다.</b> 만만함, 무례함, 손절, 부부 대화처럼 오래된 고민입니다.</li><li><b>천장은 해외가 높습니다.</b> 의자를 넣는 습관 하나로 570만 회가 나왔습니다. 성격이 아니라 행동을 부른 제목입니다.</li></ul></div></div>
+<h3 style="margin-top:36px">댓글에서 나온 다음 소재</h3><p class="note">시청자가 반박하거나 더 물어본 지점을 제목으로 바꾼 제안입니다. 조회수로 검증한 건 아닙니다.</p>
+<div class="two" style="margin-top:12px"><ul id="i1" style="margin:0;padding-left:20px"></ul><ul id="i2" style="margin:0;padding-left:20px"></ul></div></div></section>
+
+<section id="tpl"><div class="w"><h2>바로 쓰는 대본 틀 6개</h2><p>뜯어본 영상의 순서만 남겼습니다. 빈칸을 채우면 첫 초안이 됩니다.</p><div class="tpl" id="tp"></div></div></section>
+
+<section id="all"><div class="w"><h2>전체 목록 292편</h2><p>제목을 누르면 원본이 열립니다. 별을 누르면 이 브라우저에 담깁니다.</p>
+<div class="chips" id="lf"></div>
+<div class="tool"><label for="q">제목·채널 검색<input id="q" type="search" placeholder="예: 아기, 관계, POV"></label><label for="fr-r">유행<select id="fr-r"></select></label><label for="fr-o">제작 방식<select id="fr-o"></select></label><label for="fr-k">주제<select id="fr-k"></select></label><label for="fr-s">정렬<select id="fr-s"></select></label></div>
+<p class="note" id="cnt" role="status" style="margin:16px 0 6px"></p>
+<table id="tb"><thead><tr><th>제목·채널</th><th class="r">조회수</th><th class="r">구독자</th><th class="r">평소 대비</th><th class="r">길이</th><th class="r">참여율</th><th>분류</th><th><span aria-hidden="true">담기</span></th></tr></thead><tbody></tbody></table>
+<p style="margin-top:20px"><button class="btn" id="more">더 보기</button></p></div></section>
+</main>
+<div class="basis" id="basis"><div class="w"><h2>기준과 한계</h2>
+<div class="two"><div><h3>어떻게 모았나</h3><ul>
+<li>수집일은 2026년 12월 24~25일, 대상은 9월 26일부터 올라온 쇼츠입니다. 숫자는 vidIQ에서, 자막과 댓글은 Manifold로 읽었습니다.</li>
+<li>국내와 해외 대형 목록은 조회수 순입니다. 그래서 국내는 1천만 회, 해외는 1,400만 회 이상만 남았습니다. 찾은 것을 전부 담은 목록이지 유튜브의 모든 쇼츠는 아닙니다.</li>
+<li>해외 목록은 재업로드 채널을 줄이려고 참여율 2% 이상만 골랐습니다. 국내 참여율과 바로 비교하면 안 됩니다.</li>
+<li>심리·자기계발은 10만 회 이상, ‘지금 오르는 중’은 최근 2주 안에 올라온 국내 영상입니다.</li>
+<li>정치 영상 2편, 내용을 확인하기 어려운 1편, 구독자가 1만으로 표시된 1편은 뺐습니다.</li></ul></div>
+<div><h3>읽을 때 주의할 점</h3><ul>
+<li>구독자 수는 수집한 날 기준입니다. 터질 당시에는 더 적었을 가능성이 큽니다.</li>
+<li>터진 영상만 모았습니다. 같은 방식으로 만들고 묻힌 영상이 얼마나 되는지는 알 수 없습니다.</li>
+<li>쇼츠 조회수는 재생이 시작되면 세고 반복 재생도 포함됩니다. 시청 지속 시간과 클릭률은 채널 주인만 볼 수 있습니다.</li>
+<li>제작 방식과 유행 분류는 제목, 채널명, 일부 표지와 자막을 보고 제가 나눴습니다. ‘출처 불명’은 원작자가 올린 것일 수도 있습니다.</li>
+<li>기업 광고와 광고 표시가 있는 영상은 목록에 남기고 ‘광고’로 표시했습니다. 돈으로 산 노출이 섞였을 수 있습니다.</li></ul></div>
+<div><h3>지금 알아둘 유튜브 규칙</h3><ul>
+<li>2026년 10월부터 쇼츠 추천은 원본을 우대합니다. 살짝 고친 재업로드는 덜 퍼집니다.</li>
+<li>틀만 바꿔 대량으로 찍어낸 영상은 수익을 낼 수 없습니다.</li>
+<li>2027년 2월 1일부터 새로 수익 창출을 신청하려면 시청 8,000시간 또는 90일 동안 쇼츠 2,000만 회가 필요합니다. 쇼츠 수익 배분은 90일 1,000만 회가 기준입니다.</li></ul></div>
+<div><h3>출처</h3><ul>
+<li><a href="https://blog.youtube/intl/ko-kr/culture-and-trends/year-on-youtube-2026-korea/">유튜브 한국 2026년 결산</a></li>
+<li><a href="https://www.mydaily.co.kr/page/view/2026120223384575344">마이데일리, 2026 유튜브 결산 기사</a></li>
+<li><a href="https://www.anewsa.com/detail.php?number=3224149">아시아뉴스통신, 리센느 결산 기사</a></li>
+<li><a href="https://support.google.com/youtube/answer/72851">유튜브 고객센터, 파트너 프로그램 조건</a></li>
+<li><a href="https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/">유튜브 블로그, 2027년 파트너 프로그램 변경</a></li>
+<li><a href="https://blog.youtube/inside-youtube/engaged-views-youtube-explained/">유튜브 블로그, 조회수 집계 방식</a></li></ul></div></div></div></div>
+<script src="data.js"></script><script src="cards.js"></script>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),U=i=>'https://www.youtube.com/shorts/'+i,B=Object.fromEntries(ROWS.map(r=>[r.id,r]));
+const man=v=>v>=1e8?(v/1e8).toFixed(1)+'억':v>=1e6?Math.round(v/1e4).toLocaleString()+'만':(v/1e4).toFixed(1).replace('.0','')+'만',len=n=>n<60?n+'초':Math.floor(n/60)+'분'+(n%60?' '+n%60+'초':'');
+const R={N:'유행 무관',F:'유명세',T:'유행'},O={O:'직접 제작',C:'방송·작품 재편집',R:'출처 불명',I:'AI 제작',P:'제품 소개',A:'광고'},K={fam:'아기·가족',pet:'동물',make:'만들기·공정',body:'몸·도전',event:'돌발 상황',rel:'공감·코미디',work:'일터·가게',know:'지식·역사',mind:'심리·관계',self:'자기계발',show:'예능·아이돌',film:'영화·드라마',stream:'스트리머',game:'게임',sport:'스포츠',prod:'제품',etc:'기타'};
+const main=ROWS.filter(r=>r.g=='kr'||r.g=='en');
+const link=(i,t)=>{const r=B[i];return`<li><a href="${U(i)}">${E(t||r.t)}</a> <small>${man(r.v)} 회</small></li>`};
+// 첫 화면
+const ord={N:0,T:1,F:2};
+$('wall').innerHTML=main.filter(r=>r.o=='O').sort((a,b)=>ord[a.r]-ord[b.r]||b.v-a.v).map(r=>`<a class="${r.r}" href="${U(r.id)}" title="${E(r.t)}" aria-label="${E(r.t)}, ${man(r.v)} 회"><span>${E(r.t.replace(/#.*/,'')||r.c)}</span><b>${Math.round(r.v/1e4).toLocaleString()}</b></a>`).join('');
+// 막대
+const G=[['직접 제작',['O']],['방송·작품 재편집',['C']],['출처 불명',['R']],['제품·광고',['P','A']],['AI 제작',['I']]],mx=Math.max(...G.map(g=>main.filter(r=>g[1].includes(r.o)).length));
+$('b1').innerHTML=G.map(([n,o])=>{const q=main.filter(r=>o.includes(r.o));return`<div class="bar"><span>${n}</span><span class="t">${'NFT'.split('').map(k=>{const c=q.filter(r=>r.r==k).length;return c?`<i class="${k}" title="${n}, ${R[k]} ${c}편" style="width:${c/mx*100}%">${c>5?c:''}</i>`:''}).join('')}</span><b>${q.length}</b></div>`}).join('');
+const L=[['10초 이하',0,10],['11~20초',11,20],['21~30초',21,30],['31~60초',31,60],['1분 초과',61,999]].map(([n,a,b])=>[n,main.filter(r=>r.n>=a&&r.n<=b).length]),lm=Math.max(...L.map(x=>x[1]));
+const plain=(x,m,f)=>x.map(([n,c])=>`<div class="bar"><span>${n}</span><span class="t"><i title="${n} ${f(c)}" style="width:${c/m*100}%"></i></span><b>${f(c)}</b></div>`).join('');
+$('b2').innerHTML=plain(L,lm,c=>c);
+const med=a=>{a=[...a].sort((x,y)=>x-y);const h=a.length>>1;return a.length%2?a[h]:(a[h-1]+a[h])/2},kq=ROWS.filter(r=>r.g=='krk'&&r.o!='C'),s1=kq.filter(r=>r.n<=15),s2=kq.filter(r=>r.n>30);
+$('b3').innerHTML=plain([[`15초 이하 ${s1.length}편`,med(s1.map(r=>r.e))],[`30초 초과 ${s2.length}편`,med(s2.map(r=>r.e))]],1.8,c=>c.toFixed(1)+'%');
+// 유행
+const TR=[
+['리센느와 아이돌 클립','T','국내 대형 목록 92편 중 5편이 한 그룹, 리센느입니다. 지금도 방송사고 클립이 오르는 중입니다. 유튜브 한국 연말 결산에서도 화제의 중심이었다고 보도됐습니다. 최근 역주행 클립이 늘어난 베스티도 같은 흐름입니다.','팬이 아니면 멤버 이름보다 관계를 가져오세요. “막내를 강하게 키우는 리더”는 회사 이야기로도 됩니다.',['190JdgnAvY0','8lNtYgJpKPw','OvxnhSOMsxA']],
+['명절과 시즌','T','크리스마스 선물 영상은 10월 25일에 올라와 2,980만 회가 됐습니다. 할로윈 영상 두 편도 일주일쯤 먼저 나왔습니다. 수능 문제를 푼 교수 클립은 시험을 앞둔 11월 4일에 올라왔습니다.','선물처럼 준비가 필요한 소재는 두 달 전, 분위기 소재는 며칠 전입니다. 다음 차례는 새해 다짐, 설, 새 학기입니다.',['OCESH7AFqOA','xSvIZIHV1WY','UXHHZ3GRCe0']],
+['새해 다짐','T','해외에서 “오늘 시작하면 2027년이 달라진다”가 12월 2일부터 올라왔고, 비전보드와 새해 관리법이 뒤를 이었습니다.','대화 습관으로 바꾸면 “새해에 끊을 말 3개”가 됩니다. 1월 첫 주까지가 적기로 보입니다.',['icxI7C5FAP4','-Qi1xJ_RoHU','KrPH5xzFqMs']],
+['캐릭터 굿즈','T','먼작귀의 우사기와 하치, 한교동, 개구리 키캡이 나옵니다. 손에 쥐고 누르고 움직이는 화면이 공통점입니다. 일부는 표지에 광고 표시가 있습니다.','캐릭터 대신 질감과 소리를 가져오세요. 직장인 속마음을 인형으로 대신 말하게 한 영상이 좋은 예입니다.',['hBOBmTAYznU','5jkCvKr7jE0','Wx3t0VAm6JI']],
+['AI로 바꾼 장면','T','손흥민 1인칭 골, 영화 인물의 AI 춤, 고양이 사원처럼 “실제로는 못 보는 시점”을 만듭니다.','AI 자체보다 고정 인물과 상황이 있는 쪽이 오래갑니다. 실존 인물 얼굴은 피하고 합성 표시를 켜세요.',['LT4WXFbkylg','gAFXaJksr1U','-PZifHV8igI']],
+['해외: 마블, GTA 6, 스트리머','T','해외 95편 중 마블 5편, 스트리머 클립 4편입니다. GTA 6 영상은 12월 16일에 올라와 1,810만 회가 됐습니다.','한국 채널이 가져올 이유는 적습니다. 큰 작품이 나온 주에 관련 질문을 던지는 시점만 참고하세요.',['yiTFsPp6VWc','y-LHocZK5VU','dlSdlxFEMWk']]];
+// 유행 무관
+const nk=(...k)=>main.filter(r=>r.r=='N'&&k.includes(r.k)).length;
+const FR=[
+['아기와 가족',nk('fam')+'편','표정과 돌발 행동이 전부라 번역이 필요 없습니다. 국내 1~2위와 4위가 모두 이 소재입니다.','말투를 바꾸거나 자막 한마디만 더합니다. 아이 얼굴 공개는 먼저 정해 두세요.',['F1YQMBCvb00','6DD9KbnCQOo','ioZ4oFW6e0g']],
+['동물의 예상 밖 행동',nk('pet')+'편','의도하지 않은 순간이라 반전이 저절로 생깁니다. 다만 출처를 알 수 없는 영상이 대부분이라 그대로 따라 하면 안 됩니다.','직접 찍은 동물에 속마음 자막을 붙이는 쪽이 안전합니다.',['JBZjr2Rz9po','2xCQObLDZ4M','-83qsHlMppU']],
+['공감 상황극',nk('rel')+'편','“~할 때 나” 한 줄이면 시작됩니다. 혼자, 방 안에서 찍은 것이 여럿입니다.','넓은 공감보다 좁은 순간을 고르세요. 대화·관계 소재와 가장 쉽게 붙습니다.',['HB9r4oqM5NU','Wh6vmWY4sZo','DMV5sGm3KzM']],
+['일터와 동네 가게',nk('work')+'편','발레 학원, 유압 회사, 고등학교, 운동화 가게가 수천만 회를 받았습니다. 상품 대신 사람을 보여줬습니다.','일하는 곳의 말버릇, 동료 사이 규칙, 퇴근 전 1분을 찍습니다.',['k6URSq9rx_M','hUu5SngJXVI','sCxRwaI3V2c']],
+['만들기와 작업 공정',nk('make')+'편','5초에서 20초 안에 처음과 끝이 다 보입니다. 결과를 끝까지 보게 하는 힘이 있습니다.','대본 고치는 과정, 표지 만드는 과정처럼 내 작업의 속을 보여줍니다.',['CKxN0kzzMwk','C6la4hzRKYA','LdNOQkYtpOg']],
+['“왜 그랬을까” 실화',nk('know')+'편','편수는 적지만 짧은 설명만으로 1,500만~2,300만 회가 나왔습니다. 가장 이상한 사실이 첫 문장에 있습니다.','심리 실험과 연구에도 이상한 장면이 많습니다. 출처는 반드시 확인합니다.',['PD8qy6xf5Zg','heOKoPXtY3w','7By-JrhAuO0']],
+['몸으로 하는 도전',nk('body')+'편','카운트다운과 단계가 있어 끝을 기다리게 됩니다. 시리즈로 늘리기 쉽습니다.','몸 대신 말로 하는 난도 올리기로 바꿀 수 있습니다.',['_8giyKPKvSo','vLAkJ_WKdeg','HHmj_XxpCuI']]];
+const row=(a,c)=>`<div class="row ${c}"><div><div class="big">${a[0]}</div>${a[1].length>1?`<p><b>${a[1]}</b></p>`:''}</div><div><p>${a[2]}</p><p><b>가져온다면</b> ${a[3]}</p></div><ul>${a[4].map(i=>link(i)).join('')}</ul></div>`;
+$('tr').innerHTML=TR.map(a=>row(a,'T')).join('');$('fr').innerHTML=FR.map(a=>row(a,'N')).join('');
+// 소재와 틀
+const ID=['친절한 사람이 만만해 보이는 건 당신 탓이 아닙니다','“네네네” 하는 사람이 사실 잘하고 있는 것','변명 없이 사과하는 사람은 이 말을 뺍니다','대화 끝나고 집에 와서 하는 후회 7가지, 몇 개예요?','카톡 보내기 전에 세 번 고치는 사람의 심리','“옷이 좀 그렇다?”에 웃지 않고 답하는 법','남이 넣지 않은 의자까지 넣는 사람','친할수록 무례해지는 순간은 딱 하나입니다'];
+$('i1').innerHTML=ID.slice(0,4).map(x=>`<li>${x}</li>`).join('');$('i2').innerHTML=ID.slice(4).map(x=>`<li>${x}</li>`).join('');
+const TP=[
+['되묻기 대사','nvLUCpHKc_E','30~50초',['첫 화면: “(무례한 말)”을 그대로 자막으로','상황: 언제, 누구에게 들었는지 한 문장','대부분의 반응: 웃어넘긴다','바꿔 할 말: “(짧은 되묻기)” 실제 목소리로','끝: 상대가 멈칫하는 장면. “들어본 말 있으면 적어 주세요”']],
+['행동으로 부르기','nHd7_9pLMF4','30~50초',['첫 화면: “(아주 작은 행동)을 꼭 하는 사람”','두 사람 비교: 하는 사람과 안 하는 사람','이유 하나: 배려, 불안, 습관 중 무엇인지','의외의 면: 그래서 손해 보는 순간','끝: “나도 그렇다면 어떤 상황에서였나요?”']],
+['같은 질문, 다른 한 사람','k6URSq9rx_M','40~60초',['첫 화면: 도발적인 질문 한 줄','세 사람이 같은 답','조건 하나를 바꿔 다시 질문','모두의 답이 뒤집힘','끝: 답을 뒤집은 그 사람을 보여준다']],
+['가장 이상한 사실부터','PD8qy6xf5Zg','30~50초',['첫 문장: 결과만 말한다. “(누가) (이상한 행동)을 했다”','바로 이유를 준다','생활이 느껴지는 세부 두 가지','숫자 하나와 비교 대상 하나','끝: 사람다운 뒷이야기. 빈칸 하나는 남긴다']],
+['몇 개 해당돼요?','hTRP0YjzPT8','30~40초',['첫 화면: “이거 모르면 (작은 손해) 7가지”','한 줄에 하나, 4초 이내','다섯 번째쯤 의외의 항목','마지막은 가장 찔리는 항목','끝: “몇 개 해당돼요?”']],
+['점점 어려워지는 단계','_8giyKPKvSo','20~30초',['첫 화면: 마지막 단계를 살짝 보여준다','레벨 1: 누구나 되는 것','레벨 2~4: 숫자나 막대를 화면에 고정','레벨 5: 예상 밖의 조건','끝: “어디까지 됐나요?” 다음 편 예고']]];
+$('tp').innerHTML=TP.map((t,i)=>`<article><h3>${t[0]}</h3><p class="note">${t[2]}, 참고한 영상은 <a href="${U(t[1])}">${E(B[t[1]].c)}</a></p><ol>${t[3].map(x=>`<li>${x}</li>`).join('')}</ol><button class="btn" data-i="${i}">틀 복사</button></article>`).join('');
+$('tp').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const t=TP[b.dataset.i];try{await navigator.clipboard.writeText(t[0]+' ('+t[2]+')\n'+t[3].map((x,i)=>i+1+'. '+x).join('\n'));b.textContent='복사했습니다'}catch{b.textContent='복사하지 못했습니다'}setTimeout(()=>b.textContent='틀 복사',1800)};
+// 상태
+const S={c:'',g:'',r:'',o:'',k:'',s:'v',q:'',n:24};let st=new Set();
+try{st=new Set(JSON.parse(localStorage.getItem('shortsref-stars')||'[]'))}catch{}
+const chips=(el,key,opt,go)=>{const d=()=>el.innerHTML=opt.map(([v,t])=>`<button data-v="${v}" aria-pressed="${S[key]===v}">${t}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;S[key]=b.dataset.v;d();el.querySelector(`[data-v="${S[key]}"]`).focus();go()};return d};
+const cards=()=>$('cd').innerHTML=CARDS.filter(c=>!S.c||c.set==S.c).map(c=>{const r=B[c.id];return`<article class="card"><div class="shot" role="img" aria-label="표지 화면 구성"><b>${E(c.shot[0])}</b><em>${E(c.shot[1])}</em><b>${E(c.shot[2])}</b></div><div><h3><a href="${U(c.id)}">${E(r.t)}</a></h3><p class="meta">${E(r.c)}, 구독자 ${r.s.toLocaleString()}명</p><p class="meta"><b style="color:var(--ink)">${man(r.v)} 회</b>, ${len(r.n)}${r.e?`, 참여율 ${r.e}%`:''}${r.x?`<br>평소의 ${r.x.toLocaleString()}배`:''}</p><p class="meta"><span class="dot ${r.r}">${R[r.r]}</span></p><p class="meta">확인: ${c.seen}</p></div><dl><dt>구성</dt><dd>${E(c.how)}</dd><dt>댓글</dt><dd>${E(c.say)}</dd><dt>왜 통했나</dt><dd>${E(c.why)}</dd><dt>주의</dt><dd>${E(c.warn)}</dd></dl><dl class="use"><dt>옮기기</dt><dd>${E(c.use)}</dd><dt>대화 채널</dt><dd>${E(c.talk)}</dd></dl></article>`}).join('');
+const list=()=>{const q=S.q.trim().toLowerCase(),a=ROWS.filter(r=>(!S.g||(S.g=='star'?st.has(r.id):S.g=='mind'?r.g=='krk'||r.g=='enk':r.g==S.g))&&(!S.r||r.r==S.r)&&(!S.o||r.o==S.o)&&(!S.k||r.k==S.k)&&(!q||(r.t+' '+r.c+' '+r.w).toLowerCase().includes(q)));
+const f={v:r=>r.v,x:r=>r.x??-1,e:r=>r.e??-1,s:r=>-r.s,n:r=>-r.n,d:r=>+r.d.replace('-','')}[S.s];a.sort((x,y)=>f(y)-f(x));
+$('cnt').textContent=a.length?`${a.length}편 중 ${Math.min(S.n,a.length)}편`:S.g=='star'?'아직 담은 영상이 없습니다. 목록에서 별을 눌러 보세요.':'조건에 맞는 영상이 없습니다. 필터를 하나 풀어 보세요.';
+$('tb').tBodies[0].innerHTML=a.slice(0,S.n).map(r=>`<tr><td><a href="${U(r.id)}">${E(r.t)}</a><small>${E(r.c)}, ${r.d.replace('-','월 ').replace(/^0| 0/g,m=>m==' 0'?' ':'')}일</small></td><td class="r">${man(r.v)}</td><td class="r">${r.s.toLocaleString()}</td><td class="r">${r.x?r.x.toLocaleString()+'배':'–'}</td><td class="r">${len(r.n)}</td><td class="r">${r.e!=null?r.e+'%':'–'}</td><td><span class="dot ${r.r}">${E(r.w||R[r.r])}</span><small>${O[r.o]}, ${K[r.k]}</small></td><td><button class="star" data-id="${r.id}" aria-pressed="${st.has(r.id)}" aria-label="담기: ${E(r.t)}">${st.has(r.id)?'★':'☆'}</button></td></tr>`).join('');$('more').hidden=a.length<=S.n};
+const re=()=>{S.n=24;list()};
+const dc=chips($('cf'),'c',[['','전체 23편'],['free','유행과 상관없는 원본'],['mind','심리·대화'],['trend','유행을 탄 것']],cards),dl=chips($('lf'),'g',[['','전체'],['kr','국내 대형 92'],['en','해외 대형 95'],['mind','심리·자기계발 64'],['now','지금 오르는 중 41'],['star','담은 영상']],re);
+const opt=(id,k,o)=>{$(id).innerHTML=o.map(([v,t])=>`<option value="${v}">${t}</option>`).join('');$(id).onchange=e=>{S[k]=e.target.value;re()}};
+opt('fr-r','r',[['','전체'],['N','유행 무관'],['F','유명인·작품'],['T','지금 유행']]);opt('fr-o','o',[['','전체'],...Object.entries(O)]);opt('fr-k','k',[['','전체'],...Object.entries(K)]);opt('fr-s','s',[['v','조회수 높은 순'],['x','평소 대비 높은 순'],['e','참여율 높은 순'],['s','구독자 적은 순'],['n','짧은 순'],['d','최근 순']]);
+$('q').oninput=e=>{S.q=e.target.value;re()};$('more').onclick=()=>{S.n+=24;list()};
+$('tb').onclick=e=>{const b=e.target.closest('.star');if(!b)return;const i=b.dataset.id;st.has(i)?st.delete(i):st.add(i);try{localStorage.setItem('shortsref-stars',JSON.stringify([...st]))}catch{}b.setAttribute('aria-pressed',st.has(i));b.textContent=st.has(i)?'★':'☆'};
+const start=d=>{Object.assign(S,d||{});$('q').value=S.q;for(const k of'roks')$('fr-'+k).value=S[k];dc();dl();cards();list()};
+window.claude?.hot?.snapshot?.(()=>S);window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}</script></body></html>
